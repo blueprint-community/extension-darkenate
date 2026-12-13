@@ -15,13 +15,18 @@
 
 <!-- END BLUEPRINT-MANAGED README -->
 
+---
+
+> [!WARNING]
+> This project is no longer maintained as I have personally migrated to Pelican and Blueprint no longer has a relationship with Pterodactyl.
+
+---
+
 ### This project requires [Blueprint](https://blueprint.zip)
 
 ### Download the pre-compiled theme [here](https://github.com/blueprint-community/extension-darkenate/releases)
 
 ### If you encounter any bugs or have a suggestion, please create a [GitHub issue](https://github.com/blueprint-community/extension-darkenate/issues)
-
-<br>
 
 ---
 
